@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhaka newspaper</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+    header img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+    nav {
+      background: #444;
+      display: flex;
+      gap: 15px;
+      padding: 10px 20px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 20px;
+      padding: 20px;
+    }
+    .main-news {
+      background: #fff;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    .main-news img {
+      max-width: 100%;
+      border-radius: 6px;
+    }
+    .main-news h2 {
+      margin-top: 10px;
+    }
+    .sidebar {
+      background: #fff;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    .news-list article {
+      margin-bottom: 15px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #ddd;
+    }
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+    @media (max-width: 768px) {
+      .container { grid-template-columns: 1fr; }
+      nav { flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="assets/hero.jpg" alt="Logo" />
+    <div>
+      <h1>📰 Dhaka newspaper</h1>
+      <p>আজকের তারিখ: ২৪ আগস্ট ২০২৫</p>
+    </div>
+  </header>
+  <nav>
+    <a href="#">জাতীয়</a>
+    <a href="#">আন্তর্জাতিক</a>
+    <a href="#">খেলা</a>
+    <a href="#">বিনোদন</a>
+    <a href="#">প্রযুক্তি</a>
+  </nav>
+
+  <div class="container">
+    <div class="main-news">
+      <img src="assets/hero.jpg" alt="Main News" />
+      <h2>টঙ্গী সরকারি কলেজের শিক্ষার্থীদের মতে ছাত্রদলের সভাপতি হিসেবে যোগ্য এম এইচ আরিফ </h2>
+      <p>টঙ্গী সরকারি কলেজের শিক্ষার্থীদের মধ্যে সর্বসম্মতভাবে আলোচনায় এসেছে এম এইচ  আরিফের নাম। ছাত্রদলের আগামী কমিটিতে সভাপতি হিসেবে তাকেই সবচেয়ে যোগ্য বলে মনে করছেন টঙ্গী সরকারি কলেজের শিক্ষার্থীরা।
+
+শিক্ষার্থীদের মতে,এম এইচ আরিফ  দীর্ঘদিন ধরে ক্যাম্পাসে সক্রিয়ভাবে সংগঠনের হয়ে কাজ করে আসছেন। সংগঠনের নেতা-কর্মীদের পাশে থেকে তিনি শুধু রাজনৈতিক কর্মকাণ্ডেই নয়, সামাজিক ও সাংস্কৃতিক নানা উদ্যোগেও গুরুত্বপূর্ণ অবদান রেখেছেন।
+
+এক শিক্ষার্থী জানান, এম এইচ আরিফ  সবসময় আমাদের পাশে থাকেন। শিক্ষার্থীদের সমস্যা হলে তিনি তা সমাধানের চেষ্টা করেন। তাই আমরা মনে করি, তিনিই ছাত্রদলের সভাপতি হওয়ার সবচেয়ে যোগ্য।”
+
+আরেকজন শিক্ষার্থী বলেন, “কলেজে দলকে এগিয়ে নেওয়ার জন্য একজন সৎ, সাহসী এবং নিবেদিতপ্রাণ নেতৃত্ব দরকার। এম এইচ আরিফ  সেই যোগ্যতা রাখেন।”
+
+শিক্ষার্থীদের দাবি, নতুন কমিটিতে এম এইচ আরিফ সভাপতি হলে সংগঠন আরও শক্তিশালী ও ঐক্যবদ্ধ হবে।।।</p>
+    </div>
+
+    <div class="sidebar">
+      <h3>ট্রেন্ডিং নিউজ</h3>
+      <ul>
+        <li>খবর ১</li>
+        <li>খবর ২</li>
+        <li>খবর ৩</li>
+        <li>খবর ৪</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="news-list">
+      <article>
+        <h3>জাতীয় খবরের শিরোনাম</h3>
+        <p>জাতীয় খবরের সংক্ষিপ্ত বিবরণ এখানে।</p>
+      </article>
+      <article>
+        <h3>আন্তর্জাতিক খবরের শিরোনাম</h3>
+        <p>আন্তর্জাতিক খবরের সংক্ষিপ্ত বিবরণ এখানে।</p>
+      </article>
+      <article>
+        <h3>খেলার খবরের শিরোনাম</h3>
+        <p>খেলার খবরের সংক্ষিপ্ত বিবরণ এখানে।</p>
+      </article>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; ২০২৫ Dhaka newspaper. সর্বস্বত্ব সংরক্ষিত।</p>
+  </footer>
+</body>
+</html>
